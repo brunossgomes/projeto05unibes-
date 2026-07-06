@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="portfolio_style.css">
+    <link rel="stylesheet" href="contatos.html">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="imagens/favicon.ico" type="image/x-icon">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap" rel="stylesheet">
+    <title>Currículo</title>
+
+</head>
+
+<body>
+
+
+    <header id="menu">
+
+        <img class="logo" src="imagens/profile picture1.webp" style="width: 150px; height: 150px;">
+
+        <h1>Portfólio e Currículo</h1>
+
+        <h2>Bruno da Silva Gomes</h2>
+
+        <nav>
+            <a class="links1" href="index.html">currículo</a>
+            <a class="links1" href="portfólio.html">portfólio</a>
+            <a class="links1" href="contatos.html">contatos</a>
+        </nav>
+        <main>
+    </header>
+
+
+    <div id="info01">
+
+        <h3>Informações Pessoais:</h3>
+        <ul>
+            <li>Rua jorge rodrigues N°520, Cid.Kamel, São Paulo, 11 94089-7166, brunossgomes2014@gmail.com, Brasileiro e
+                Solteiro.</li>
+        </ul>
+
+    </div>
+
+    <main>
+        <form action="mailto:brunossgomes2014@gmail.com" method="post" enctype="text/plain">
+            <fieldset>
+                <legend> Identificação do Usuário </legend>
+                <p>
+                    <label for="nome"> Nome:</label>
+                    <input type="text" name="Nome" id="cnome" size="50" maxlength="50"
+                        placeholder="Digite aqui seu nome completo." required autocomplete="on" autofocus>
+
+                </p>
+
+                <p>
+                    <label for="Senha"> Senha </label>
+                    <input type="password" nome="senha" id="csenha" size="10" max="8" placeholder="8 Digitos">
+                </p>
+
+                <p>
+                    <label for="Email"> E-mail: </label>
+                    <input type="Email" name="Email" id="cmail" id="cemail" size="36" max="30"
+                        placeholder="Digite o seu e-mail aqui" required>
+                </p>
+            </fieldset>
+
+            <fieldset>
+                <p>
+                    <legend> Sexo </legend>
+                <P>
+
+                    <input type="radio" name="Sexo" id="cmasc">
+                    <label for="Sexo"> Masculino </label>
+                </P>
+
+                <input type="radio" name="Sexo" checked id="cfem">
+                <label for="Sexo"> Feminino </label>
+                </p>
+                <input type="radio" name="Sexo" id="coutro">
+                <label for="Sexo"> Outro </label>
+            </fieldset>
+
+            <p>
+                </fieldset>
+
+            <fieldset>
+                <label for=""> Data de nascimento </label>
+                <input type="date" name="data" id="cdata">
+                </p>
+            </fieldset>
+
+            <fieldset>
+                <legend> Endereço do Usuário</legend>
+                <p>
+                    <label for=""> logradouro</label>
+                    <input type="text" name="rua" id="crua" size="50" maxlength="50" placeholder="Rua., Av., Trav...">
+                </p>
+                <p>
+                    <label for=""> Número: </label>
+                    <input type="number" name="num" id="cnum" size="5" min="0" max="9999" step="1" value="1">
+                </p>
+                <p>
+                    <label for=""> Estado:</label>
+                    <select name="Estado" id="cestado">
+                        <option value=""> Selecione um estado </option>
+                        <option value="AL"> Alagoas </option>
+                        <option value="AC">Acre</option>
+                        <option value="AP">Amapá</option>
+                        <option value="AM">Amazonas</option>
+                        <option value="BA">Bahia</option>
+                        <option value="CE">Ceará</option>
+                        <option value="DF">Distrito Federal</option>
+                        <option value="ES">Espírito Santo</option>
+                        <option value="GO">Goiás</option>
+                        <option value="MA">Maranhão</option>
+                        <option value="MT">Mato Grosso</option>
+                        <option value="MS">Mato Grosso do Sul</option>
+                        <option value="MG">Minas Gerais</option>
+                        <option value="PA">Pará</option>
+                        <option value="PB">Paraíba</option>
+                        <option value="PR">Paraná</option>
+                        <option value="PE">Pernambuco</option>
+                        <option value="PI">Piauí</option>
+                        <option value="RJ">Rio de Janeiro</option>
+                        <option value="RN">Rio Grande do Norte</option>
+                        <option value="RS">Rio Grande do Sul</option>
+                        <option value="RO">Rondônia</option>
+                        <option value="RR">Roraima</option>
+                        <option value="SC">Santa Catarina</option>
+                        <option value="SP">São Paulo</option>
+                        <option value="SE">Sergipe</option>
+                        <option value="TO">Tocantins</option>
+                    </select>
+                </p>
+                <label for=""> Cidade </label>
+                <input type="city" name="cidade" id="ccidade" placeholder="Digite o nome da sua cidade aqui">
+
+                </p>
+            </fieldset>
+
+            <fieldset>
+                <legend> Mensagem do Usuário: </legend>
+
+                <p>
+                    <label for=""> Mensagem: </label>
+                </p>
+
+                <p>
+                    <textarea name="msg" id="cmsg" cols="50" rows="10" placeholder="Digite aqui sua mensagem" required
+                        maxlength="1000">
+               </textarea>
+
+                </p>
+
+            </fieldset>
+            <br>
+            <input type="button" value="Enviar" class="btn" name="Enviar">
+            <input type="reset" value="Limpar" class="btn" name="Limpar">
+
+            </p>
+            </fieldset>
+
+        </form>
+    </main>
+
+    <br>
+    <br>
+    <br>
+
+
+    <footer>
+        ❄️ Portifólio - 2026 Designer Bruno da Silva Gomes.❄️
+        <a href="https://www.instagram.com/"> <img src="imagens/Instagram_.png" width="30">
+            <a href="https://www.facebook.com/"> <img src="imagens/facebook.png" width="30">
+                <a href="https://x.com/?lang=pt"> <img src="imagens/twitter_x.png" width="30">
+                    <a href="https://www.linkedin.com/"> <img src="imagens/linkedin.png" width="30">
+
+
+
+    </footer>
+    </main>
+
+</body>
+
+</htmL>
