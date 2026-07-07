@@ -1,0 +1,12 @@
+form{
+    margin: auto 15rem auto 22rem;
+    width: 800px;
+}
+fieldset{
+    border: 2px;
+    margin: 20px;
+}
+
+legend{
+    color: #008cff;
+}
